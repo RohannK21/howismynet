@@ -14,12 +14,12 @@ Checking a network often means installing several tools and reading raw numbers.
  
 **One command with curl:**
 ```bash
-curl -fsSL https://github.com/<your-username>/howismynet/archive/refs/heads/main.tar.gz | tar -xz && cd howismynet-main && sudo ./install.sh
+curl -fsSL https://github.com/RohannK21/howismynet/archive/refs/heads/main.tar.gz | tar -xz && cd howismynet-main && sudo ./install.sh
 ```
  
 **Or clone it:**
 ```bash
-git clone <your-repo-url> howismynet
+git clone https://github.com/RohannK21/howismynet
 cd howismynet
 sudo ./install.sh
 ```
