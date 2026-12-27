@@ -50,7 +50,7 @@ Speeds are in Mbps, ping and jitter in ms. Anything below "OKAY" shows **NO**.
 | Online gaming | download ≥ 5, ping < 50, jitter < 10 | download ≥ 3, ping < 100, jitter < 30 |
 | Large uploads | upload ≥ 20 | upload ≥ 5 |
 
-# One liners review just for fun >.<
+### One liners review just for fun >.<
 
 If you liked it and think it's helpful, a star would be appreciated :)
 
